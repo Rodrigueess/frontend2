@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTunes Media Explorer</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="ambient-background">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+</div>
+    <div class="geral">
+
+        <nav id="globalnav">
+            <div class="nav-content">
+                <ul class="nav-list">
+                    <li class="nav-item brand-logo">
+                        <a href="#" id="link-home" class="nav-link">
+                            <img src="assets/img/applelogo.png" alt="iTunes Explorer">
+                            <span>Media Explorer</span>
+                        </a>
+                    </li>
+                    <div class="nav-menu-items">
+                        <li class="nav-item"><a href="#" id="nav-btn-search" class="nav-link">Buscar Mídia</a></li>
+                        <li class="nav-item"><a href="#" id="nav-btn-fav" class="nav-link">Meus Favoritos</a></li>
+                    </div>
+                    <!-- Ícones Rápidos de Ação -->
+                    <div class="nav-icons">
+                        <li class="nav-item"><a href="#" id="link-search" class="nav-link search-icon"><img src="assets/img/lupa.png" alt="Buscar"></a></li>
+                        <li class="nav-item"><a href="#" id="link-fav" class="nav-link bag-icon"><img src="assets/img/bag-icon.png" alt="Favoritos" title="Meus Favoritos"></a></li>
+                    </div>
+                </ul>
+            </div>
+        </nav>
+
+
+        <section id="home-view" class="spa-view active">
+            <div class="welcome-hero">
+                <div class="hero-text">
+                    <h2 class="headline">Explore o Universo iTunes</h2>
+                    <h3 class="subhead">Busque por milhões de músicas, filmes, podcasts e aplicativos usando a base de dados oficial da Apple.</h3>
+                    <div class="cta-links">
+                        <a href="#" id="cta-search" class="button-blue">Começar a Buscar</a>
+                        <a href="#" id="cta-fav" class="button-outline">Ver Meus Favoritos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="search-view" class="spa-view">
+            <div class="search-container">
+                <h2 class="headline">Buscar na iTunes Store</h2>
+                <div class="search-box">
+                    <input type="text" id="input-search" placeholder="Digite uma música, artista, filme...">
+                    <button id="btn-search" class="button-blue">Buscar</button>
+                </div>
+                <p id="error-msg" class="error-message"></p>
+                <div id="results-grid" class="cards-grid"></div>
+            </div>
+        </section>
+
+        <section id="fav-view" class="spa-view">
+            <div class="search-container">
+                <h2 class="headline">Meus Favoritos</h2>
+                <div id="favorites-grid" class="cards-grid"></div>
+            </div>
+        </section>
+    </div> 
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
